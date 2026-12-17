@@ -343,6 +343,7 @@ EOT
 								'args' => [
 									'--headless',
 									'--disable-gpu',
+									'--window-size=1280,1024',
 									'--proxy-server=\'direct://\'',
 									'--proxy-bypass-list=*',
 									'--user-agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.69 Safari/537.36 wp-browser"',
@@ -920,7 +921,7 @@ EOL;
 			'--network=host ' .
 			'--name=%3$s_selenium ' .
 			'--shm-size="2g" ' .
-			'seleniarm/standalone-%4$s:4.1.4-20220429',
+			'selenium/standalone-%4$s:4.55.0-20261212',
 			$columns,
 			$lines,
 			$this->get_project_subdomain(),
